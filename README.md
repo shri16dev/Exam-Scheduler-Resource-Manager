@@ -75,5 +75,3 @@ docker run --rm -p 8080:8080 -e SPRING_DATASOURCE_URL=jdbc:postgresql://host.doc
 - `POST /api/registrations`
 - `GET /api/students`
 
-## Screenshots
-Add screenshots of Dashboard, Timetable, and Generate pages here.
